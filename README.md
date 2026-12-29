@@ -6,7 +6,7 @@ My product management portfolio, published with GitHub Pages.
 
 ## About
 
-I'm a full-stack software engineer at Clarivate Analytics in Bangalore and an aspiring product manager. This site brings together my product work, background and resume in one place.
+I'm a full-stack software engineer in Bangalore at Insira, formerly Clarivate Life Sciences & Healthcare, and an aspiring product manager. This site brings together my product work, background and resume in one place.
 
 ## What's on the site
 
